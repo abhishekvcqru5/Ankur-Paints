@@ -9,9 +9,10 @@ Confirm that the following details in `index.html` match your exact Google Play 
 - **App Name:** Ankur Paints
 - **Package Name:** *(optional: add your Android package ID, e.g. `com.ankurpaints.app`, if you want it listed)*
 - **Website:** `https://ankur-paints.in.at.center/`
-- **Developer / Legal Entity:** VCQRU Private Limited
-- **Registered Address:** Unit 1502–1503, 15th Floor, Tower-4, DLF Corporate Greens, Sector-74A, Narsinghpur, Gurugram, Haryana - 122004, India
-- **Contact Email:** `info@vcqru.com` / `sales@vcqru.com`
+- **Developer / Legal Entity:** Ankur Paints and Inks Private Limited
+- **Registered Address:** Bandia Road Industrial Area, Parsakhera, Bareilly, Uttar Pradesh - 243502, India
+- **Contact Email:** `ankurpaints91@gmail.com`
+- **Phone:** `+91 95579 61127` | `+91 99273 82098`
 
 Update `index.html` if your Google Play listing uses a different developer name, legal entity, address, or email (for example, Ankur Paints' own entity details), and ensure the disclosures match your Data safety form in Google Play Console.
 
